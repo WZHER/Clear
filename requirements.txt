@@ -1,0 +1,10 @@
+# Clear - Windows 清理工具 依赖
+
+# 核心依赖（Python 自带）
+# - tkinter (GUI)
+# - winreg (注册表)
+# - os, shutil, glob, pathlib (文件操作)
+# - configparser (INI解析)
+
+# 额外依赖
+pywin32>=300            # Windows COM API（快捷方式目标解析）
